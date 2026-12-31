@@ -66,21 +66,133 @@
 
 Postly provides a digital service that allows businesses and individuals in Denmark to send physical letters online without needing a printer or postage stamp. Users upload PDFs or type text, and Postly prints, envelopes, and dispatches the mail via the Danish postal system (dao). The service includes API access for automated mailing, test keys, webhook notifications, and integrates with platforms like Zapier, Make, and n8n. Founded by Gustav Nørrelund and operated by Northgrove (CVR 38823574), Postly is a Danish company based in Frederiksberg.
 
-**Areas:** Company
+**Areas:** Company · Mailing · API · Denmark · Automation · Digital
 
 ## Postly on APIs.io
 
 Everything profiled for Postly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/postly-dk/](https://apis.io/providers/postly-dk/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Postly API](https://apis.io/apis/postly-dk/postly-api/) — Send physical letters via Postly API.
+- [Postly API API](https://apis.io/apis/postly-dk/postly-api-api/) — Send physical letters in Denmark. Postly prints the letter, puts it in an envelope and hands it to dao (the Danish postal carrier). The amount is taken from…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Postly Dk Webhooks](https://apis.io/asyncapis/postly-dk/postly-dk-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Letter](https://apis.io/schemas/postly-dk/postly-dk-letter/)
+- [LetterCreated](https://apis.io/schemas/postly-dk/postly-dk-letter-created/)
+- [LetterRequest](https://apis.io/schemas/postly-dk/postly-dk-letter-request/)
+- [Proof](https://apis.io/schemas/postly-dk/postly-dk-proof/)
+- [Template](https://apis.io/schemas/postly-dk/postly-dk-template/)
+- [WebhookEndpoint](https://apis.io/schemas/postly-dk/postly-dk-webhook-endpoint/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Postly Dk Context](https://apis.io/jsonld/postly-dk/postly-dk-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Postly API Rules](https://apis.io/rules/postly-dk/postly-dk-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Postly Authentication](https://apis.io/security/postly-dk/postly-dk-authentication/)
+- [Postly Domain Security](https://apis.io/security/postly-dk/postly-dk-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Postly Plans Pricing](https://apis.io/plans/postly-dk/postly-dk-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://postly.dk/)
+- [Documentation](https://postly.dk/guides)
+- [Getting started](https://postly.dk/en/api/getting-started)
+- [API reference](https://postly.dk/llms.txt)
+- [Pricing](https://postly.dk/en/pricing)
+- [Sign up](https://postly.dk/en/business/signup)
+- [Terms of service](https://postly.dk/terms)
+- [Privacy policy](https://postly.dk/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/postly-dk/](https://apis.io/providers/postly-dk/).
+**Kin Score 55.6** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 29.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/postly-dk/](https://apis.io/providers/postly-dk/).
 
 ## How this profile is made
 
